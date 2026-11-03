@@ -7,3 +7,4 @@ Consider edge cases
 Check documentation
 Add comment
 Potential optimization
+Note: performance implications
