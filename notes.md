@@ -9,3 +9,4 @@ Add comment
 Potential optimization
 Note: performance implications
 Small improvement
+Potential optimization
